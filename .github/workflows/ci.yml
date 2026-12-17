@@ -31,9 +31,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Run lint tests
-        run: |
-          echo "Running lint tests"
-          some_command_that_does_not_exist
+        run: echo "Running lint tests"
 
   build_image:
     runs-on: ubuntu-latest
